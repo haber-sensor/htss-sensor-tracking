@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import StatusGauge from './components/StatusGauge';
 import StatusCards from './components/StatusCards';
@@ -157,6 +158,9 @@ function App() {
 
       {/* Vercel Speed Insights */}
       <SpeedInsights />
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
